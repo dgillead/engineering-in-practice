@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "profile": {
+    "id": "professional-profile",
+    "publication_status": "approved",
+    "full_name": "Darnell Gillead",
+    "current_title": "Lead Software Engineer",
+    "professional_summary": "Lead Software Engineer with experience in enterprise application development, backend engineering, software architecture, technical leadership, and cloud modernization. Currently developing expertise in AI-powered applications and agent engineering.",
+    "education": [
+      {
+        "credential": "Bachelor's degree",
+        "field_of_study": "Software Engineering"
+      }
+    ],
+    "professional_focus": [
+      "Backend engineering",
+      "Software and system architecture",
+      "Cloud modernization",
+      "Technical leadership"
+    ],
+    "current_learning_focus": [
+      "AI application development",
+      "LLM tool calling",
+      "AI agent development"
+    ],
+    "skill_ids": [
+      "dotnet",
+      "cloud-architecture",
+      "distributed-systems",
+      "technical-leadership",
+      "ai-assisted-development",
+      "llm-applications",
+      "llm-tool-calling"
+    ],
+    "featured_project_ids": [
+      "freight-pricing-platform"
+    ]
+  }
+}

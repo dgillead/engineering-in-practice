@@ -1,0 +1,211 @@
+{
+  "schema_version": "1.0",
+  "description": "Public-facing project records for the AI Technical Portfolio Agent. Only approved records may be used by the deployed agent.",
+  "projects": [
+    {
+      "id": "freight-pricing-platform",
+      "name": "Enterprise Freight Pricing Platform",
+      "category": "Enterprise Application Modernization",
+      "status": "production",
+      "publication_status": "approved",
+      "summary": "Helped build and evolve a modern cloud-based enterprise freight pricing platform that replaced an unmaintainable legacy application.",
+      "business_problem": "The existing freight pricing application had become difficult to maintain and required a sustainable replacement.",
+      "solution": "Developed a replacement platform using modern software engineering practices, with cloud readiness and long-term maintainability as core objectives.",
+      "contributions": [
+        {
+          "id": "freight-pricing-contribution-001",
+          "description": "Originally developed the replacement platform from the ground up."
+        },
+        {
+          "id": "freight-pricing-contribution-002",
+          "description": "Own the platform's technical direction and architectural decisions in the current lead engineering role."
+        },
+        {
+          "id": "freight-pricing-contribution-003",
+          "description": "As part of the team, helped establish cloud engineering and deployment practices that were used to inform guidelines for subsequent applications."
+        },
+        {
+          "id": "freight-pricing-contribution-004",
+          "description": "Guide technical planning and implementation for continued platform development and enterprise integrations."
+        }
+      ],
+      "outcomes": [
+        {
+          "id": "freight-pricing-outcome-001",
+          "description": "Replaced an increasingly unmaintainable legacy application with a modern enterprise platform."
+        },
+        {
+          "id": "freight-pricing-outcome-002",
+          "description": "Contributed reusable cloud engineering practices that influenced later applications."
+        },
+        {
+          "id": "freight-pricing-outcome-003",
+          "description": "Supports large-scale freight pricing operations."
+        }
+      ],
+      "skill_ids": [
+        "csharp",
+        "dotnet",
+        "azure",
+        "cloud-architecture",
+        "technical-leadership",
+        "ci-cd",
+        "rest-api-design"
+      ],
+      "keywords": [
+        "freight pricing",
+        "legacy modernization",
+        "enterprise engineering",
+        "cloud adoption",
+        "technical ownership"
+      ],
+      "related_role_ids": [
+        "rxo-lead-software-engineer",
+        "rxo-senior-software-engineer"
+      ]
+    },
+    {
+      "id": "cloud-modernization-migration",
+      "name": "Enterprise Cloud Modernization & Migration",
+      "category": "Cloud Modernization",
+      "status": "in_progress",
+      "publication_status": "approved",
+      "summary": "Leading and contributing to cloud modernization and migration initiatives across multiple established enterprise applications.",
+      "business_problem": "Existing enterprise applications require architectural adaptation and modernization to operate effectively in a new cloud environment.",
+      "solution": "Plan and guide cloud migration efforts, evaluate alternative approaches, and adapt existing systems to the target platform while preserving business functionality.",
+      "contributions": [
+        {
+          "id": "cloud-migration-contribution-001",
+          "description": "Lead technical planning and architectural decisions for cloud modernization work on key enterprise applications."
+        },
+        {
+          "id": "cloud-migration-contribution-002",
+          "description": "Evaluate cloud service alternatives and engineering trade-offs to guide migration decisions."
+        },
+        {
+          "id": "cloud-migration-contribution-003",
+          "description": "Work through application redesign requirements where existing hosting and execution models do not translate directly between platforms."
+        },
+        {
+          "id": "cloud-migration-contribution-004",
+          "description": "Coordinate implementation planning with engineers and stakeholders to support continuity of existing business capabilities."
+        }
+      ],
+      "outcomes": [],
+      "skill_ids": [
+        "azure",
+        "gcp",
+        "cloud-architecture",
+        "distributed-systems",
+        "technical-leadership",
+        "data-migration"
+      ],
+      "keywords": [
+        "cloud migration",
+        "cloud modernization",
+        "application modernization",
+        "architecture",
+        "enterprise systems",
+        "cross-cloud migration"
+      ],
+      "related_role_ids": [
+        "rxo-lead-software-engineer",
+        "rxo-senior-software-engineer"
+      ],
+      "scope": "Consolidated initiative encompassing modernization and cloud migration work across multiple enterprise applications."
+    },
+    {
+      "id": "ai-assisted-engineering-initiatives",
+      "name": "AI-Assisted Engineering & Developer Automation",
+      "category": "AI-Assisted Software Engineering",
+      "status": "in_progress",
+      "publication_status": "approved",
+      "summary": "Contributing to initiatives that apply AI-assisted development practices and developer automation to enterprise software engineering workflows.",
+      "business_problem": "Explore ways to improve software delivery efficiency and consistency while preserving appropriate human oversight, code quality, and engineering standards.",
+      "solution": "Develop reusable AI-assisted development workflows and tools, evaluate automated quality controls, and help establish engineering practices for agent-supported software delivery.",
+      "contributions": [
+        {
+          "id": "ai-engineering-contribution-001",
+          "description": "Design reusable AI development tooling and workflows that help engineers analyze repositories, plan work, and identify opportunities to improve unit testing."
+        },
+        {
+          "id": "ai-engineering-contribution-002",
+          "description": "Contribute to engineering guidance for specification-driven and test-first approaches to AI-assisted development."
+        },
+        {
+          "id": "ai-engineering-contribution-003",
+          "description": "Explore AI-assisted development workflows that automate engineering tasks while incorporating code quality checks, testing, and human oversight."
+        },
+        {
+          "id": "ai-engineering-contribution-004",
+          "description": "Evaluate quality and security practices for reusable AI development tooling used across engineering teams."
+        }
+      ],
+      "outcomes": [],
+      "skill_ids": [
+        "cursor",
+        "ai-assisted-development",
+        "spec-driven-development",
+        "technical-leadership",
+        "ci-cd"
+      ],
+      "keywords": [
+        "AI-assisted engineering",
+        "developer productivity",
+        "agentic coding",
+        "developer tooling",
+        "developer automation",
+        "software delivery",
+        "engineering standards"
+      ],
+      "related_role_ids": [
+        "rxo-lead-software-engineer"
+      ],
+      "scope": "Consolidated initiative capturing public-safe contributions to AI-assisted software engineering processes and developer tooling. Work in exploration or planning is not represented as production deployment."
+    },
+    {
+      "id": "enterprise-systems-integration",
+      "name": "Enterprise Systems Integration",
+      "category": "Enterprise Application Integration",
+      "status": "in_progress",
+      "publication_status": "approved",
+      "summary": "Leading and contributing to integrations between enterprise applications to support connected business workflows and dependable information exchange.",
+      "business_problem": "Business processes span multiple enterprise applications, creating a need for consistent and maintainable ways to exchange information and coordinate workflows.",
+      "solution": "Design and evolve application integration capabilities using established API engineering practices, with attention to maintainability and cross-team requirements.",
+      "contributions": [
+        {
+          "id": "enterprise-integration-contribution-001",
+          "description": "Lead technical planning and implementation for application integration work that connects enterprise systems."
+        },
+        {
+          "id": "enterprise-integration-contribution-002",
+          "description": "Collaborate with product stakeholders and partner engineering teams to translate cross-system requirements into maintainable integration capabilities."
+        },
+        {
+          "id": "enterprise-integration-contribution-003",
+          "description": "Make architectural decisions about how applications exchange information, while balancing reliability, extensibility, and existing business workflows."
+        }
+      ],
+      "outcomes": [],
+      "skill_ids": [
+        "dotnet",
+        "rest-api-design",
+        "distributed-systems",
+        "technical-leadership"
+      ],
+      "keywords": [
+        "enterprise integration",
+        "systems integration",
+        "application integration",
+        "API design",
+        "cross-team collaboration",
+        "business workflows"
+      ],
+      "related_role_ids": [
+        "rxo-lead-software-engineer",
+        "rxo-senior-software-engineer"
+      ],
+      "scope": "Consolidated, public-safe summary of enterprise application integrations. No internal endpoint, data contract, authentication, customer, or deployment details are included."
+    }
+  ]
+}

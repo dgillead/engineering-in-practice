@@ -1,0 +1,546 @@
+{
+  "schema_version": "1.0",
+  "description": "Approved public-facing technical skill inventory for the AI Technical Portfolio Agent.",
+  "skills": [
+    {
+      "id": "csharp",
+      "name": "C#",
+      "category": "programming_languages",
+      "experience_level": "professional",
+      "competencies": [
+        "Backend application development",
+        "Enterprise software development"
+      ],
+      "related_project_ids": [
+        "freight-pricing-platform"
+      ],
+      "keywords": [
+        "c-sharp",
+        "c#"
+      ],
+      "publication_status": "approved"
+    },
+    {
+      "id": "javascript",
+      "name": "JavaScript",
+      "category": "programming_languages",
+      "experience_level": "professional",
+      "competencies": [
+        "Web application development"
+      ],
+      "related_project_ids": [],
+      "keywords": [
+        "js"
+      ],
+      "publication_status": "approved"
+    },
+    {
+      "id": "python",
+      "name": "Python",
+      "category": "programming_languages",
+      "experience_level": "hands_on",
+      "competencies": [
+        "LLM application experiments",
+        "API integration and scripting"
+      ],
+      "related_project_ids": [],
+      "keywords": [
+        "python3"
+      ],
+      "publication_status": "approved"
+    },
+    {
+      "id": "sql",
+      "name": "SQL",
+      "category": "programming_languages",
+      "experience_level": "professional",
+      "competencies": [
+        "Relational data querying",
+        "Data-oriented application development"
+      ],
+      "related_project_ids": [],
+      "keywords": [
+        "queries",
+        "relational"
+      ],
+      "publication_status": "approved"
+    },
+    {
+      "id": "html-css",
+      "name": "HTML and CSS",
+      "category": "web_technologies",
+      "experience_level": "professional",
+      "competencies": [
+        "Web interface development"
+      ],
+      "related_project_ids": [],
+      "keywords": [
+        "html",
+        "css"
+      ],
+      "publication_status": "approved"
+    },
+    {
+      "id": "dotnet",
+      "name": ".NET",
+      "category": "frameworks",
+      "experience_level": "professional",
+      "competencies": [
+        "Backend service development",
+        "Enterprise application modernization"
+      ],
+      "related_project_ids": [
+        "freight-pricing-platform"
+      ],
+      "keywords": [
+        "dotnet",
+        "asp.net",
+        "c#"
+      ],
+      "publication_status": "approved"
+    },
+    {
+      "id": "react",
+      "name": "React",
+      "category": "frameworks",
+      "experience_level": "professional",
+      "competencies": [
+        "Frontend application development"
+      ],
+      "related_project_ids": [],
+      "keywords": [
+        "reactjs"
+      ],
+      "publication_status": "approved"
+    },
+    {
+      "id": "azure",
+      "name": "Microsoft Azure",
+      "category": "cloud_platforms",
+      "experience_level": "professional",
+      "competencies": [
+        "Cloud-hosted application development",
+        "Cloud modernization"
+      ],
+      "related_project_ids": [
+        "freight-pricing-platform"
+      ],
+      "keywords": [
+        "azure",
+        "microsoft cloud"
+      ],
+      "publication_status": "approved"
+    },
+    {
+      "id": "gcp",
+      "name": "Google Cloud",
+      "category": "cloud_platforms",
+      "experience_level": "professional",
+      "competencies": [
+        "Cloud migration and architectural evaluation",
+        "Cloud application modernization"
+      ],
+      "related_project_ids": [],
+      "keywords": [
+        "gcp",
+        "google cloud platform"
+      ],
+      "publication_status": "approved"
+    },
+    {
+      "id": "gke",
+      "name": "Google Kubernetes Engine",
+      "category": "cloud_services",
+      "experience_level": "professional",
+      "competencies": [
+        "Container orchestration in cloud modernization work"
+      ],
+      "related_project_ids": [],
+      "keywords": [
+        "gke",
+        "kubernetes"
+      ],
+      "publication_status": "approved"
+    },
+    {
+      "id": "cloud-run",
+      "name": "Google Cloud Run",
+      "category": "cloud_services",
+      "experience_level": "professional",
+      "competencies": [
+        "Containerized cloud workloads and jobs in migration work"
+      ],
+      "related_project_ids": [],
+      "keywords": [
+        "cloud run",
+        "cloud run jobs"
+      ],
+      "publication_status": "approved"
+    },
+    {
+      "id": "pubsub",
+      "name": "Google Cloud Pub/Sub",
+      "category": "cloud_services",
+      "experience_level": "professional",
+      "competencies": [
+        "Event-driven messaging in cloud modernization work"
+      ],
+      "related_project_ids": [],
+      "keywords": [
+        "pubsub",
+        "pub/sub",
+        "messaging"
+      ],
+      "publication_status": "approved"
+    },
+    {
+      "id": "cloud-scheduler",
+      "name": "Google Cloud Scheduler",
+      "category": "cloud_services",
+      "experience_level": "professional",
+      "competencies": [
+        "Cloud scheduling patterns in migration planning"
+      ],
+      "related_project_ids": [],
+      "keywords": [
+        "scheduler",
+        "scheduled jobs"
+      ],
+      "publication_status": "approved"
+    },
+    {
+      "id": "bigquery",
+      "name": "Google BigQuery",
+      "category": "data_platforms",
+      "experience_level": "professional",
+      "competencies": [
+        "Cloud data processing and query integration"
+      ],
+      "related_project_ids": [],
+      "keywords": [
+        "big query",
+        "gcp data"
+      ],
+      "publication_status": "approved"
+    },
+    {
+      "id": "azure-durable-functions",
+      "name": "Azure Durable Functions",
+      "category": "cloud_services",
+      "experience_level": "professional",
+      "competencies": [
+        "Background workflow orchestration",
+        "Cloud-based data processing"
+      ],
+      "related_project_ids": [],
+      "keywords": [
+        "durable functions",
+        "orchestration"
+      ],
+      "publication_status": "approved"
+    },
+    {
+      "id": "azure-service-bus",
+      "name": "Azure Service Bus",
+      "category": "cloud_services",
+      "experience_level": "professional",
+      "competencies": [
+        "Asynchronous enterprise messaging"
+      ],
+      "related_project_ids": [],
+      "keywords": [
+        "service bus",
+        "message queues"
+      ],
+      "publication_status": "approved"
+    },
+    {
+      "id": "apigee",
+      "name": "Apigee",
+      "category": "cloud_services",
+      "experience_level": "professional",
+      "competencies": [
+        "Enterprise API management and integration planning"
+      ],
+      "related_project_ids": [],
+      "keywords": [
+        "api gateway",
+        "api management"
+      ],
+      "publication_status": "approved"
+    },
+    {
+      "id": "sql-server",
+      "name": "SQL Server",
+      "category": "databases",
+      "experience_level": "professional",
+      "competencies": [
+        "Relational database development and data workflows"
+      ],
+      "related_project_ids": [],
+      "keywords": [
+        "mssql",
+        "microsoft sql server"
+      ],
+      "publication_status": "approved"
+    },
+    {
+      "id": "postgresql",
+      "name": "PostgreSQL",
+      "category": "databases",
+      "experience_level": "professional",
+      "competencies": [
+        "Relational database development"
+      ],
+      "related_project_ids": [],
+      "keywords": [
+        "postgres"
+      ],
+      "publication_status": "approved"
+    },
+    {
+      "id": "mongodb",
+      "name": "MongoDB",
+      "category": "databases",
+      "experience_level": "professional",
+      "competencies": [
+        "Document-oriented data storage"
+      ],
+      "related_project_ids": [],
+      "keywords": [
+        "mongo",
+        "nosql"
+      ],
+      "publication_status": "approved"
+    },
+    {
+      "id": "git",
+      "name": "Git",
+      "category": "developer_tools",
+      "experience_level": "professional",
+      "competencies": [
+        "Source control and collaborative development"
+      ],
+      "related_project_ids": [],
+      "keywords": [
+        "version control"
+      ],
+      "publication_status": "approved"
+    },
+    {
+      "id": "cursor",
+      "name": "Cursor",
+      "category": "developer_tools",
+      "experience_level": "professional",
+      "competencies": [
+        "AI-assisted engineering workflows",
+        "Developer tooling and skills"
+      ],
+      "related_project_ids": [],
+      "keywords": [
+        "cursor ide",
+        "ai coding"
+      ],
+      "publication_status": "approved"
+    },
+    {
+      "id": "rest-api-design",
+      "name": "REST API Design",
+      "category": "engineering_competencies",
+      "experience_level": "professional",
+      "competencies": [
+        "Backend API design",
+        "Enterprise service integration"
+      ],
+      "related_project_ids": [
+        "freight-pricing-platform"
+      ],
+      "keywords": [
+        "rest",
+        "http",
+        "apis"
+      ],
+      "publication_status": "approved"
+    },
+    {
+      "id": "cloud-architecture",
+      "name": "Cloud Architecture",
+      "category": "engineering_competencies",
+      "experience_level": "professional",
+      "competencies": [
+        "Architectural decision-making",
+        "Cloud modernization"
+      ],
+      "related_project_ids": [
+        "freight-pricing-platform"
+      ],
+      "keywords": [
+        "cloud design",
+        "architecture"
+      ],
+      "publication_status": "approved"
+    },
+    {
+      "id": "distributed-systems",
+      "name": "Distributed Systems",
+      "category": "engineering_competencies",
+      "experience_level": "professional",
+      "competencies": [
+        "Service-oriented system design",
+        "Asynchronous processing patterns"
+      ],
+      "related_project_ids": [],
+      "keywords": [
+        "distributed architecture",
+        "microservices"
+      ],
+      "publication_status": "approved"
+    },
+    {
+      "id": "ci-cd",
+      "name": "CI/CD",
+      "category": "engineering_competencies",
+      "experience_level": "professional",
+      "competencies": [
+        "Automated build and deployment workflows"
+      ],
+      "related_project_ids": [],
+      "keywords": [
+        "continuous integration",
+        "continuous delivery",
+        "pipelines"
+      ],
+      "publication_status": "approved"
+    },
+    {
+      "id": "data-migration",
+      "name": "Data Migration and Transformation",
+      "category": "engineering_competencies",
+      "experience_level": "professional",
+      "competencies": [
+        "Enterprise data migration",
+        "Data mapping and validation"
+      ],
+      "related_project_ids": [],
+      "keywords": [
+        "etl",
+        "migration"
+      ],
+      "publication_status": "approved"
+    },
+    {
+      "id": "technical-leadership",
+      "name": "Technical Leadership",
+      "category": "engineering_competencies",
+      "experience_level": "professional",
+      "competencies": [
+        "Technical direction and design decisions",
+        "Engineering collaboration and mentoring"
+      ],
+      "related_project_ids": [
+        "freight-pricing-platform"
+      ],
+      "keywords": [
+        "lead engineer",
+        "system design"
+      ],
+      "publication_status": "approved"
+    },
+    {
+      "id": "observability",
+      "name": "Observability",
+      "category": "engineering_competencies",
+      "experience_level": "professional",
+      "competencies": [
+        "Production troubleshooting",
+        "Logging and operational visibility"
+      ],
+      "related_project_ids": [],
+      "keywords": [
+        "logging",
+        "monitoring"
+      ],
+      "publication_status": "approved"
+    },
+    {
+      "id": "agile-scrum",
+      "name": "Agile and Scrum",
+      "category": "engineering_competencies",
+      "experience_level": "professional",
+      "competencies": [
+        "Sprint planning and engineering delivery",
+        "Cross-functional collaboration"
+      ],
+      "related_project_ids": [],
+      "keywords": [
+        "scrum",
+        "agile"
+      ],
+      "publication_status": "approved"
+    },
+    {
+      "id": "spec-driven-development",
+      "name": "Spec-Driven Development",
+      "category": "engineering_competencies",
+      "experience_level": "professional",
+      "competencies": [
+        "Developing specification-led AI-assisted workflows"
+      ],
+      "related_project_ids": [],
+      "keywords": [
+        "sdd",
+        "specifications"
+      ],
+      "publication_status": "approved"
+    },
+    {
+      "id": "ai-assisted-development",
+      "name": "AI-Assisted Software Development",
+      "category": "ai_engineering",
+      "experience_level": "professional",
+      "competencies": [
+        "Adoption of AI-enabled development workflows",
+        "Developer tooling and practices"
+      ],
+      "related_project_ids": [],
+      "keywords": [
+        "ai coding",
+        "agentic development"
+      ],
+      "publication_status": "approved"
+    },
+    {
+      "id": "llm-applications",
+      "name": "LLM Application Development",
+      "category": "ai_engineering",
+      "experience_level": "hands_on",
+      "competencies": [
+        "LLM API usage in learning projects",
+        "Experimental response validation"
+      ],
+      "related_project_ids": [],
+      "keywords": [
+        "large language models",
+        "llm",
+        "ai applications"
+      ],
+      "publication_status": "approved"
+    },
+    {
+      "id": "llm-tool-calling",
+      "name": "LLM Tool Calling",
+      "category": "ai_engineering",
+      "experience_level": "hands_on",
+      "competencies": [
+        "Experimenting with model-invoked function calls and tool responses"
+      ],
+      "related_project_ids": [],
+      "keywords": [
+        "function calling",
+        "tools",
+        "openai sdk"
+      ],
+      "publication_status": "approved"
+    }
+  ]
+}

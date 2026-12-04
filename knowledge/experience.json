@@ -1,0 +1,158 @@
+{
+  "schema_version": "1.0",
+  "description": "Public-approved employment and leadership history. Role start dates and supporting content derive from the supplied LinkedIn export and user-provided professional context; the three previously unconfirmed end dates were confirmed by the user.",
+  "experience": [
+    {
+      "id": "rxo-lead-software-engineer",
+      "company": "RXO",
+      "title": "Lead Software Engineer",
+      "start_date": "2026-02",
+      "end_date": null,
+      "is_current_role": true,
+      "date_review_status": "confirmed",
+      "summary": "Provide technical leadership and architectural direction for enterprise software applications in the logistics industry.",
+      "responsibilities": [
+        {
+          "id": "rxo-lead-resp-001",
+          "description": "Own technical direction and architectural decisions for an enterprise freight pricing platform."
+        },
+        {
+          "id": "rxo-lead-resp-002",
+          "description": "Guide engineering implementation and technical planning for new features, modernization work, and integrations."
+        },
+        {
+          "id": "rxo-lead-resp-003",
+          "description": "Collaborate with product stakeholders and engineers to translate requirements into practical technical solutions."
+        },
+        {
+          "id": "rxo-lead-resp-004",
+          "description": "Support technical knowledge sharing and engineering process improvements across teams."
+        }
+      ],
+      "achievements": [
+        {
+          "id": "rxo-lead-ach-001",
+          "description": "Assumed technical ownership of a production enterprise application with a substantial operational footprint."
+        }
+      ],
+      "skill_ids": [
+        "dotnet",
+        "cloud-architecture",
+        "technical-leadership",
+        "distributed-systems",
+        "rest-api-design"
+      ],
+      "project_ids": [
+        "freight-pricing-platform"
+      ],
+      "publication_status": "approved"
+    },
+    {
+      "id": "rxo-senior-software-engineer",
+      "company": "RXO",
+      "title": "Senior Software Engineer",
+      "start_date": "2024-09",
+      "end_date": "2026-01",
+      "is_current_role": false,
+      "date_review_status": "confirmed_by_user",
+      "summary": "Worked on enterprise application development, modernization, and technical initiatives in the logistics industry.",
+      "responsibilities": [
+        {
+          "id": "rxo-senior-resp-001",
+          "description": "Designed and implemented enterprise software functionality and integrations."
+        },
+        {
+          "id": "rxo-senior-resp-002",
+          "description": "Contributed to application modernization and cross-team engineering initiatives."
+        },
+        {
+          "id": "rxo-senior-resp-003",
+          "description": "Supported technical planning, collaboration, and knowledge sharing."
+        }
+      ],
+      "achievements": [],
+      "skill_ids": [
+        "dotnet",
+        "rest-api-design",
+        "cloud-architecture"
+      ],
+      "project_ids": [
+        "freight-pricing-platform"
+      ],
+      "publication_status": "approved"
+    },
+    {
+      "id": "coyote-senior-software-engineer",
+      "company": "Coyote Logistics",
+      "title": "Senior Software Engineer",
+      "start_date": "2022-10",
+      "end_date": "2024-08",
+      "is_current_role": false,
+      "date_review_status": "confirmed_by_user",
+      "summary": "Held a senior engineering position developing and maintaining enterprise logistics software.",
+      "responsibilities": [],
+      "achievements": [],
+      "skill_ids": [],
+      "project_ids": [],
+      "publication_status": "approved"
+    },
+    {
+      "id": "coyote-software-engineer",
+      "company": "Coyote Logistics",
+      "title": "Software Engineer",
+      "start_date": "2018-01",
+      "end_date": "2022-09",
+      "is_current_role": false,
+      "date_review_status": "confirmed_by_user",
+      "summary": "Developed software for logistics business applications.",
+      "responsibilities": [],
+      "achievements": [],
+      "skill_ids": [],
+      "project_ids": [],
+      "publication_status": "approved"
+    },
+    {
+      "id": "coyote-software-development-intern",
+      "company": "Coyote Logistics",
+      "title": "IT Intern - Software Development",
+      "start_date": "2017-09",
+      "end_date": "2018-01",
+      "is_current_role": false,
+      "date_review_status": "confirmed_from_linkedin",
+      "summary": "Completed a software development internship with a logistics company.",
+      "responsibilities": [],
+      "achievements": [],
+      "skill_ids": [],
+      "project_ids": [],
+      "publication_status": "approved"
+    },
+    {
+      "id": "usaf-aerospace-propulsion-technician",
+      "company": "United States Air Force",
+      "title": "Aerospace Propulsion Technician",
+      "start_date": "2009-01",
+      "end_date": "2015-01",
+      "is_current_role": false,
+      "date_review_status": "confirmed_from_linkedin",
+      "summary": "Served in aircraft propulsion maintenance, performing technical inspection, troubleshooting, repair, and equipment testing.",
+      "responsibilities": [
+        {
+          "id": "usaf-resp-001",
+          "description": "Inspected, maintained, tested, and repaired aircraft propulsion equipment."
+        },
+        {
+          "id": "usaf-resp-002",
+          "description": "Diagnosed mechanical problems using technical documentation and engineering diagrams."
+        },
+        {
+          "id": "usaf-resp-003",
+          "description": "Evaluated maintenance work and followed established technical and safety procedures."
+        }
+      ],
+      "achievements": [],
+      "skill_ids": [],
+      "project_ids": [],
+      "publication_status": "approved"
+    }
+  ]
+}
