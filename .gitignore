@@ -25,6 +25,7 @@ Thumbs.db
 
 # IDE local files
 .idea/
+.vscode/
 
 # Generated evaluation reports
 /evaluation-results/
