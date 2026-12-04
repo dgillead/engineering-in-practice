@@ -1,6 +1,10 @@
 # AI Technical Portfolio Agent
 
-[![Python Tests](https://github.com/dgillead/portfolio-agent/actions/workflows/tests.yml/badge.svg)](https://github.com/dgillead/portfolio-agent/actions/workflows/tests.yml)
+[![Python Tests](https://github.com/dgillead/engineering-in-practice/actions/workflows/tests.yml/badge.svg)](https://github.com/dgillead/engineering-in-practice/actions/workflows/tests.yml)
+
+Repository History
+
+This repository was created from a clean snapshot of an existing development project. The original commit history was intentionally excluded to protect private development information. All application code, tests, and evaluations are included in this public release.
 
 An AI-powered technical portfolio agent built with Python, the OpenAI SDK, and Gradio.
 
