@@ -1,6 +1,6 @@
 [project]
 name = "portfolio-agent"
-version = "0.1.0"
+version = "version = "1.0.0"
 description = "AI-powered technical portfolio agent"
 requires-python = ">=3.11"
 dependencies = [
