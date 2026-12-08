@@ -1,12 +1,27 @@
 This repository was created from a clean snapshot of an existing development project. The original commit history was intentionally excluded to protect private development information. All application code, tests, and evaluations are included in this public release.
 
-# AI Technical Portfolio Agent
+
+# Engineering in Practice
+
+**An AI Technical Portfolio Agent built with Python, OpenAI, and Gradio.**
 
 [![Python Tests](https://github.com/dgillead/engineering-in-practice/actions/workflows/tests.yml/badge.svg)](https://github.com/dgillead/engineering-in-practice/actions/workflows/tests.yml)
 
-An AI-powered technical portfolio agent built with Python, the OpenAI SDK, and Gradio.
+**[Live Demo](https://ai-technical-portfolio-agent.onrender.com/)** | **[Technical Article](ARTICLE_URL)**
+> **Note:** The live demo runs on Render's free tier and may take a short time to respond after being idle.
 
-The application provides an interactive way to explore my professional background, technical skills, engineering experience, and projects. Rather than relying on a static prompt containing all professional information, the agent uses structured retrieval tools to find relevant evidence and generate grounded responses.
+Engineering in Practice is an AI-powered portfolio agent designed to answer questions about my professional background, engineering experience, technical skills, and projects.
+
+Rather than relying solely on a system prompt or the model's general knowledge, the application uses a curated, structured knowledge base and function-calling tools to retrieve verified information and generate grounded responses.
+
+The project was developed as a hands-on exploration of applied AI engineering, with an emphasis on the challenges that extend beyond basic LLM integration:
+
+- **Grounded response generation:** Retrieving relevant information while avoiding unsupported claims and project attributions.
+- **Agent evaluation:** Measuring tool selection, retrieval quality, groundedness, persona adherence, and answer completeness.
+- **Reliability and security:** Testing prompt-injection scenarios, enforcing tool-output integrity, and managing operational constraints such as rate limits.
+
+The accompanying technical article, *Building an AI Agent Was Easy. Learning to Trust It Was the Hard Part*, documents the engineering challenges, failures, and lessons encountered during development.
+
 
 ## Features
 
